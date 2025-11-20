@@ -59,7 +59,7 @@ The strategy generates three key visualizations:
 
 ## Author
 
-Sungyeon Hong - [LinkedIn](https://www.linkedin.com/in/sungyeon-hong/) | [GitHub](https://github.com/yourusername)
+Sungyeon Hong - [GitHub](https://github.com/syHong23)
 
 ## License
 
